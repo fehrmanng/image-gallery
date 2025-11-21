@@ -72,7 +72,14 @@
     };
     
     ImageGallery.prototype.render = function() {
+        var bgTitle = this.container.getAttribute('data-title') || '';
+        
         var html = '<div class="image-gallery-wrapper">';
+        
+        if (bgTitle) {
+            html += '<div class="gallery-bg-title">' + bgTitle + '</div>';
+        }
+        
         html += '<div class="gallery-main">';
         html += '<div class="gallery-slides">';
         
